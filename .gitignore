@@ -1,0 +1,21 @@
+# Secrets and local configuration
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local vector database
+chroma_db/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Locally generated distribution archives
+rag_file_retrieval_demo.zip
+rag_file_retrieval_github.zip
+rag_file_retrieval_hr_demo.zip
